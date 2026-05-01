@@ -1,0 +1,15 @@
+[project]
+name = "musicleaner"
+version = "0.1.0"
+description = "Read-only duplicate scanner for old iTunes and Music libraries."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mutagen>=1.47",
+]
+
+[project.scripts]
+musicleaner = "musicleaner:main"
+
+[tool.ruff]
+line-length = 100
